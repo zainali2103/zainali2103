@@ -35,6 +35,7 @@ My goal is simple: build clean, scalable data platforms, automate the boring par
 </p>
 <p align="center">
   <img src="https://go-skill-icons.vercel.app/api/icons?i=airflow,spark,snowflake,redshift,bigquery,pandas,numpy,plotly,tableau,metabase,n8n,claude,ollama,githubcopilot,cursor&perline=15" alt="data and ai stack" />
+</p>
 <p align="center">
   <img src="dbt.png" height="48" alt="dbt" />
   <img src="powerbi.png" height="48" alt="Power BI" />
@@ -53,21 +54,10 @@ My goal is simple: build clean, scalable data platforms, automate the boring par
 | [Data Analysis Projects](https://github.com/zainali2103/Data-Analysis-Projects) | End-to-end exploratory and business analysis notebooks |
 | [Spam Checker](https://github.com/zainali2103/Spam-Checker-Logistic-Regression) | Logistic regression spam classifier |
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">🐍 Contribution Activity</h2>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zainali2103&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zainali2103&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zainali2103&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
-
-<h2 align="center">📈 Activity Graph</h2>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zainali2103&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+  <img src="https://raw.githubusercontent.com/zainali2103/zainali2103/output/github-contribution-grid-snake-dark.svg" alt="contribution snake animation" />
 </div>
 
 ---
