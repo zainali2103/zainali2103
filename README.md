@@ -32,43 +32,18 @@ My goal is simple: build clean, scalable data platforms, automate the boring par
 
 <h2 align="center">💻 Tech Stack</h2>
 
-<div align="center">
-
-<b>Languages and Cloud</b><br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=python,postgres,mysql,aws" height="48" alt="languages and cloud" />
-
-<br><br>
-
-<b>Data Engineering, Orchestration and CI/CD</b><br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=airflow,spark,snowflake,redshift,bigquery,docker,kubernetes,git,github,githubactions" height="48" alt="data engineering" />
-
-<br><br>
-
-<b>Analytics, ML and BI</b><br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pandas,numpy,sklearn,plotly,tableau,metabase" height="48" alt="analytics and bi" />
-
-<br><br>
-
-<b>AI, Automation and Dev Tools</b><br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=claude,ollama,githubcopilot,cursor,n8n,vscode" height="48" alt="ai and automation" />
-
-<br><br>
-
-<b>Also</b><br>
-<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" />
-<img src="https://img.shields.io/badge/GPT--4-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/ETL%2FELT-4B5563?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Dimensional%20Modeling-4B5563?style=for-the-badge" />
-
-<br><br>
-
-<b>Languages</b><br>
-<img src="https://img.shields.io/badge/English-C1-2F81F7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/German-A2-2F81F7?style=for-the-badge" />
-
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,aws,docker,kubernetes,git,github,githubactions,vscode,sklearn&perline=11" alt="core stack" />
+</p>
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=airflow,spark,snowflake,redshift,bigquery,pandas,numpy,plotly,tableau,metabase,n8n,claude,ollama,githubcopilot,cursor&perline=15" alt="data and ai stack" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" />
+  <img src="https://img.shields.io/badge/GPT--4-412991?style=for-the-badge&logo=openai&logoColor=white" />
+</p>
 
 <h2 align="center">📌 Featured Projects</h2>
 
