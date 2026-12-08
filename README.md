@@ -37,10 +37,10 @@ My goal is simple: build clean, scalable data platforms, automate the boring par
   <img src="https://go-skill-icons.vercel.app/api/icons?i=airflow,spark,snowflake,redshift,bigquery,pandas,numpy,plotly,tableau,metabase,n8n,claude,ollama,githubcopilot,cursor&perline=15" alt="data and ai stack" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/dbt-24292F?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Power%20BI-24292F?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/UiPath-24292F?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/GPT--4-24292F?style=for-the-badge" />
+  <img src="assets/dbt.png" height="48" alt="dbt" />
+  <img src="assets/powerbi.png" height="48" alt="Power BI" />
+  <img src="assets/uipath.png" height="48" alt="UiPath" />
+  <img src="assets/openai.png" height="48" alt="GPT-4" />
 </p>
 
 <h2 align="center">📌 Featured Projects</h2>
