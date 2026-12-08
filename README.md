@@ -10,13 +10,15 @@
 
 <h2 align="center">🚀 About Me</h2>
 
-Analytics Engineer based in Berlin, Germany 🇩🇪, with an MSc in Data Science and 4+ years of hands-on experience across data analytics, engineering, and AI/ML, from early internships through to my current remote role at Shaheen Solutions. I help businesses turn messy raw data into decisions they can act on, from ETL pipelines and BI dashboards to LLM-powered automation.
+Hi, I'm Zain - an Analytics Engineer based in Berlin, focused on **data engineering** and **AI**.
 
-- 🔭 I'm currently working on agentic AI systems and scalable data architectures
-- 🧠 I specialize in SQL, Python, predictive analytics, and Robotic Process Automation (RPA)
-- 🌱 I'm deepening my work on dbt, Airflow, and modern analytics-engineering workflows
-- 💬 Ask me about data modelling, pipelines, BI dashboards, RPA, or API integration
-- 📫 Reach me at **zainali210399@gmail.com**
+I enjoy building scalable, production-ready data pipelines and analytics systems with **SQL** and **Python**, turning messy raw data into reliable, well-documented assets that teams can actually trust.
+
+Currently, I'm going deeper into **dbt**, **Apache Airflow**, **BigQuery**, **Snowflake**, and **agentic AI / LLM pipelines**, while designing dimensional models and automation workflows that cut manual work and keep data clean from source to dashboard.
+
+Over the past 4+ years I've built **ETL/ELT pipelines**, **data marts**, and **BI layers** across construction, credit-bureau, and banking data, and lately I've been bridging classic analytics engineering with **LLM-powered automation** and **RAG systems**. I like owning the full path: ingesting from messy sources, modelling and validating the data, then scaling it into platforms that stay fast and reliable as they grow.
+
+My goal is simple: build clean, scalable data platforms, automate the boring parts with AI, and grow into an engineer who designs systems that last.
 
 <h2 align="center">🤝 Connect</h2>
 
@@ -32,40 +34,39 @@ Analytics Engineer based in Berlin, Germany 🇩🇪, with an MSc in Data Scienc
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,postgres,mysql,docker,kubernetes,git,github,aws,sklearn" alt="core stack" />
+<b>Languages and Cloud</b><br>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=python,postgres,mysql,aws" height="48" alt="languages and cloud" />
 
 <br><br>
 
-<b>Data Engineering and Warehousing</b><br>
-<img src="https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white" />
-<img src="https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white" />
-<img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white" />
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white" />
-<img src="https://img.shields.io/badge/Redshift-8C4FFF?style=flat&logo=amazonredshift&logoColor=white" />
-<img src="https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white" />
-<img src="https://img.shields.io/badge/ETL%2FELT-4B5563?style=flat" />
-<img src="https://img.shields.io/badge/Dimensional%20Modeling-4B5563?style=flat" />
+<b>Data Engineering, Orchestration and CI/CD</b><br>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=airflow,spark,snowflake,redshift,bigquery,docker,kubernetes,git,github,githubactions" height="48" alt="data engineering" />
 
 <br><br>
 
-<b>Data Analysis and BI</b><br>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white" />
-<img src="https://img.shields.io/badge/Metabase-509EE3?style=flat&logo=metabase&logoColor=white" />
+<b>Analytics, ML and BI</b><br>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=pandas,numpy,sklearn,plotly,tableau,metabase" height="48" alt="analytics and bi" />
 
 <br><br>
 
-<b>AI / ML, Automation and Dev Tools</b><br>
-<img src="https://img.shields.io/badge/GPT--4-412991?style=flat&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/UiPath-FA4616?style=flat&logo=uipath&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white" />
-<img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" />
+<b>AI, Automation and Dev Tools</b><br>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=claude,ollama,githubcopilot,cursor,n8n,vscode" height="48" alt="ai and automation" />
+
+<br><br>
+
+<b>Also</b><br>
+<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" />
+<img src="https://img.shields.io/badge/GPT--4-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/ETL%2FELT-4B5563?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Dimensional%20Modeling-4B5563?style=for-the-badge" />
+
+<br><br>
+
+<b>Languages</b><br>
+<img src="https://img.shields.io/badge/English-C1-2F81F7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/German-A2-2F81F7?style=for-the-badge" />
 
 </div>
 
