@@ -2,9 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:16161E&height=200&section=header&text=Zain%20Ali&fontColor=ffffff&fontSize=52&animation=fadeIn&fontAlignY=38&desc=Analytics%20Engineer%20%7C%20Data%20%2B%20AI%2FML%20%2B%20Automation&descAlignY=58&descSize=18" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Building+real+intelligence%2C+not+just+models;Turning+raw+data+into+decisions;SQL+%7C+Python+%7C+dbt+%7C+Airflow+%7C+Agentic+AI" alt="Typing SVG" />
-
-<img src="https://komarev.com/ghpvc/?username=zainali2103&label=Profile%20views&color=2F81F7&style=flat" alt="profile views" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=+Building+real+intelligence%2C+not+just+models;+Turning+raw+data+into+decisions;+SQL+%7C+Python+%7C+dbt+%7C+Airflow+%7C+Agentic+AI" alt="Typing SVG" />
 
 </div>
 
@@ -39,10 +37,10 @@ My goal is simple: build clean, scalable data platforms, automate the boring par
   <img src="https://go-skill-icons.vercel.app/api/icons?i=airflow,spark,snowflake,redshift,bigquery,pandas,numpy,plotly,tableau,metabase,n8n,claude,ollama,githubcopilot,cursor&perline=15" alt="data and ai stack" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" />
-  <img src="https://img.shields.io/badge/GPT--4-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/dbt-24292F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Power%20BI-24292F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/UiPath-24292F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GPT--4-24292F?style=for-the-badge" />
 </p>
 
 <h2 align="center">📌 Featured Projects</h2>
