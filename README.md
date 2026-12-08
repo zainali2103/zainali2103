@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="392cf408ba0887f854a028a252428fcb.jpg" width="100%" alt="banner" />
+<img src="banner.png" width="100%" alt="banner" />
 
 <h1>Hi 👋, I'm Zain Ali</h1>
 
@@ -29,7 +29,7 @@ My goal is simple: build clean, scalable data platforms, automate the boring par
 </td>
 <td width="38%" valign="top" align="center">
 
-<img src="18995eb5e900cf3f914b918bcb295137.jpg" width="100%" alt="astronaut" />
+<img src="astronaut.png" width="100%" alt="astronaut" />
 
 </td>
 </tr>
