@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:16161E&height=200&section=header&text=Zain%20Ali&fontColor=ffffff&fontSize=52&animation=fadeIn&fontAlignY=38&desc=Analytics%20Engineer%20%7C%20Data%20%2B%20AI%2FML%20%2B%20Automation&descAlignY=58&descSize=18" alt="header" />
+<img src="392cf408ba0887f854a028a252428fcb.jpg" width="100%" alt="banner" />
+
+<h1>Hi 👋, I'm Zain Ali</h1>
+
+<h3>Analytics Engineer | Data + AI/ML + Automation</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=+Building+real+intelligence%2C+not+just+models;+Turning+raw+data+into+decisions;+SQL+%7C+Python+%7C+dbt+%7C+Airflow+%7C+Agentic+AI" alt="Typing SVG" />
 
@@ -8,15 +12,28 @@
 
 <h2 align="center">🚀 About Me</h2>
 
+<table>
+<tr>
+<td width="62%" valign="top">
+
 Hi, I'm Zain - an Analytics Engineer based in Berlin, focused on **data engineering** and **AI**.
 
 I enjoy building scalable, production-ready data pipelines and analytics systems with **SQL** and **Python**, turning messy raw data into reliable, well-documented assets that teams can actually trust.
 
 Currently, I'm going deeper into **dbt**, **Apache Airflow**, **BigQuery**, **Snowflake**, and **agentic AI / LLM pipelines**, while designing dimensional models and automation workflows that cut manual work and keep data clean from source to dashboard.
 
-Over the past 4+ years I've built **ETL/ELT pipelines**, **data marts**, and **BI layers** across construction, credit-bureau, and banking data, and lately I've been bridging classic analytics engineering with **LLM-powered automation** and **RAG systems**. I like owning the full path: ingesting from messy sources, modelling and validating the data, then scaling it into platforms that stay fast and reliable as they grow.
+Over the past 4+ years I've built **ETL/ELT pipelines**, **data marts**, and **BI layers** across construction, credit-bureau, and banking data, and lately I've been bridging classic analytics engineering with **LLM-powered automation** and **RAG systems**.
 
 My goal is simple: build clean, scalable data platforms, automate the boring parts with AI, and grow into an engineer who designs systems that last.
+
+</td>
+<td width="38%" valign="top" align="center">
+
+<img src="18995eb5e900cf3f914b918bcb295137.jpg" width="100%" alt="astronaut" />
+
+</td>
+</tr>
+</table>
 
 <h2 align="center">🤝 Connect</h2>
 
@@ -57,7 +74,7 @@ My goal is simple: build clean, scalable data platforms, automate the boring par
 <h2 align="center">🐍 Contribution Activity</h2>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/zainali2103/zainali2103/output/github-contribution-grid-snake-dark.svg" alt="contribution snake animation" />
+  <img src="https://raw.githubusercontent.com/zainali2103/zainali2103/output/github-contribution-grid-snake-dark.svg?v=2" alt="contribution snake animation" />
 </div>
 
 ---
