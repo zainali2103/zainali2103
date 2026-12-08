@@ -71,10 +71,10 @@ My goal is simple: build clean, scalable data platforms, automate the boring par
 | [Data Analysis Projects](https://github.com/zainali2103/Data-Analysis-Projects) | End-to-end exploratory and business analysis notebooks |
 | [Spam Checker](https://github.com/zainali2103/Spam-Checker-Logistic-Regression) | Logistic regression spam classifier |
 
-<h2 align="center">🐍 Contribution Activity</h2>
+<h2 align="center">🟡 Contribution Activity</h2>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/zainali2103/zainali2103/output/github-contribution-grid-snake-dark.svg?v=2" alt="contribution snake animation" />
+  <img src="https://raw.githubusercontent.com/zainali2103/zainali2103/output/pacman-contribution-graph-dark.svg" alt="pacman contribution graph" />
 </div>
 
 ---
