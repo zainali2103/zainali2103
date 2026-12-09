@@ -62,14 +62,7 @@ My goal is simple: build clean, scalable data platforms, automate the boring par
 
 <h2 align="center">📌 Featured Projects</h2>
 
-| Project | What it does |
-| --- | --- |
-| [Agentic Task Scheduler](https://github.com/zainali2103/Agentic-Task-Scheduler) | LLM-powered dynamic task planning and scheduling (MSc thesis work) |
-| [Multi-Model Road Prediction](https://github.com/zainali2103/Multi_Model_Road_Prediction_ML_Project) | Comparative ML models for road condition prediction |
-| [SQL Projects](https://github.com/zainali2103/SQL_PROJECTS) | Analytical SQL queries, modelling, and reporting work |
-| [LinkedIn Automation with RPA](https://github.com/zainali2103/LinkedIn-Automation-with-RPA) | Automating repetitive LinkedIn workflows with RPA |
-| [Data Analysis Projects](https://github.com/zainali2103/Data-Analysis-Projects) | End-to-end exploratory and business analysis notebooks |
-| [Spam Checker](https://github.com/zainali2103/Spam-Checker-Logistic-Regression) | Logistic regression spam classifier |
+
 
 <h2 align="center">🟡 Contribution Activity</h2>
 
