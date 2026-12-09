@@ -60,10 +60,6 @@ My goal is simple: build clean, scalable data platforms, automate the boring par
   <img src="openai.png" height="48" alt="GPT-4" />
 </p>
 
-<h2 align="center">📌 Featured Projects</h2>
-
-
-
 <h2 align="center">🟡 Contribution Activity</h2>
 
 <div align="center">
